@@ -1,0 +1,29 @@
+[
+    {
+        "kind": "text",
+        "payload": {
+            "text": "Hello, world!",
+            "fontSize": 16
+        }
+    },
+    {
+        "kind": "text",
+        "payload": {
+            "text": "Test!",
+            "fontSize": 32
+        }
+    },
+    {
+        "kind": "timer",
+        "payload": {
+            "date": 200000
+        }
+    },
+    {
+        "kind": "sfsymbol",
+        "payload": {
+           "systemName": "heart",
+           "size": 32
+        }
+    }
+]

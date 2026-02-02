@@ -1,0 +1,15 @@
+{
+  "originHash" : "a6b517af0d9451b492506aae681f67619b83cea0dad3ea1c0f5cff2a0b54fb21",
+  "pins" : [
+    {
+      "identity" : "kzfilewatchers",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/krzysztofzablocki/KZFileWatchers",
+      "state" : {
+        "revision" : "d27a9557427d261adccdf4b566acc9d9c0fec6f4",
+        "version" : "1.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}
